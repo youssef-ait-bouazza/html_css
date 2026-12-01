@@ -1,0 +1,1 @@
+Placez ici les images des logos de vos compétences (html.png, css.png, python.png, bash.png, shell.png, linux.png, packet-tracer.png, vmware.png, reseau.png).

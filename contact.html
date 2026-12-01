@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez BloomPetals pour commander un bouquet ou demander un devis pour votre mariage, anniversaire ou réception.">
+    <title>BloomPetals — Contact</title>
+    <link rel="stylesheet" href="bloompetals.css">
+</head>
+<body>
+
+    <!-- Barre de navigation -->
+    <header class="navbar">
+        <nav aria-label="Navigation principale">
+            <ul class="nav-links">
+                <li><a href="bloompetals.html">Home</a></li>
+                <li><a href="entreprise.html">Entreprise</a></li>
+                <li><a href="realisations.html">Réalisations</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <form class="search-form" action="realisations.html" method="get">
+            <input type="search" name="q" placeholder="Rechercher..." aria-label="Rechercher sur le site">
+        </form>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <h1 class="brand-title">BloomPetals</h1>
+        <h2 class="page-subtitle">Contactez-nous</h2>
+
+        <p class="intro-text">
+            Un projet floral, un mariage, un anniversaire ou une demande de devis ? Remplissez le
+            formulaire ci-dessous et notre équipe vous répondra sous 24 heures.
+        </p>
+
+        <hr class="divider">
+
+        <div class="contact-layout">
+            <!-- Formulaire de contact -->
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="civilite">Civilité</label>
+                    <select id="civilite" name="civilite" required>
+                        <option value="">-- Choisir --</option>
+                        <option value="madame">Madame</option>
+                        <option value="monsieur">Monsieur</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nom">Nom *</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="prenom">Prénom *</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="06 00 00 00 00">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="adresse">Adresse postale</label>
+                    <input type="text" id="adresse" name="adresse" placeholder="Numéro, rue, code postal et ville">
+                </div>
+
+                <div class="form-group">
+                    <label for="evenement">Type d'événement</label>
+                    <select id="evenement" name="evenement">
+                        <option value="mariage">Mariage</option>
+                        <option value="anniversaire">Anniversaire</option>
+                        <option value="reception">Réception / Gala</option>
+                        <option value="bouquet">Bouquet personnalisé</option>
+                        <option value="atelier">Atelier floral</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre message *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Décrivez vos envies, la date de l'événement et vos couleurs préférées..." required></textarea>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="rgpd" name="rgpd" required>
+                    <label for="rgpd" style="font-weight: normal; margin: 0;">
+                        J'accepte la politique de confidentialité et que mes informations soient utilisées pour traiter ma demande. *
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Envoyer ma demande</button>
+            </form>
+
+            <!-- Coordonnées de la boutique -->
+            <aside class="contact-info-box" aria-label="Coordonnées BloomPetals">
+                <h3>Atelier BloomPetals</h3>
+                <p><strong>Adresse :</strong><br>12 Avenue des Fleurs, 06400 Cannes</p>
+                <p><strong>Téléphone :</strong><br><a href="tel:0493000000">04 93 00 00 00</a></p>
+                <p><strong>Email :</strong><br><a href="mailto:contact@bloompetals.fr">contact@bloompetals.fr</a></p>
+                <p><strong>Horaires :</strong><br>Du mardi au samedi<br>9h00 - 19h00</p>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <p>&copy; 2026 BloomPetals — Créations florales pour vos événements.</p>
+    </footer>
+
+</body>
+</html>

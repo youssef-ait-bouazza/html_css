@@ -1,0 +1,231 @@
+/* ==========================================================================
+   Feuille de style principale - CV Youssef AIT BOUAZZA
+   ========================================================================== */
+
+/* Variables de thème et couleurs */
+:root {
+    --primary-color: #1e3a8a;       /* Bleu marine profond */
+    --primary-light: #3b82f6;       /* Bleu vif d'accent */
+    --text-main: #1f2937;           /* Texte sombre principal */
+    --text-muted: #4b5563;          /* Texte secondaire */
+    --bg-page: #f3f4f6;             /* Fond gris très doux */
+    --bg-card: #ffffff;             /* Fond blanc des blocs */
+    --border-color: #e5e7eb;        /* Bordures douces */
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    --radius: 8px;
+}
+
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 2rem 1rem;
+}
+
+/* Conteneur principal simulant la page de CV */
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--bg-card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 2.5rem;
+}
+
+/* ==========================================================================
+   En-tête (Header) et Coordonnées
+   ========================================================================== */
+header {
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+}
+
+header section h2 {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+header ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 1.2rem;
+}
+
+header a {
+    color: var(--primary-light);
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+/* Bouton de téléchargement du CV en PDF */
+.btn-download {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-download:hover {
+    background-color: var(--primary-light);
+    color: #ffffff;
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Sections du contenu principal
+   ========================================================================== */
+section {
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+/* Articles : Expériences et Formations */
+article {
+    background-color: #fafafa;
+    border-left: 3px solid var(--primary-light);
+    padding: 1rem 1.2rem;
+    margin-bottom: 1rem;
+    border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+article h3 {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    margin-bottom: 0.3rem;
+}
+
+article h3 em {
+    color: var(--primary-color);
+    font-style: normal;
+}
+
+article p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+article ul {
+    margin-left: 1.2rem;
+    color: var(--text-main);
+}
+
+article li {
+    margin-bottom: 0.2rem;
+}
+
+/* ==========================================================================
+   Section Compétences (Badges avec Logos)
+   ========================================================================== */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.skills-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.skills-list li:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary-light);
+    background-color: #ffffff;
+}
+
+.skills-list img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* ==========================================================================
+   Pied de page (Footer)
+   ========================================================================== */
+footer {
+    border-top: 1px solid var(--border-color);
+    padding-top: 1.5rem;
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+footer a {
+    color: var(--primary-color);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer small {
+    display: block;
+    margin-top: 0.8rem;
+    color: #9ca3af;
+}
+
+/* ==========================================================================
+   Impression (Print)
+   ========================================================================== */
+@media print {
+    body {
+        max-width: 100%;
+        box-shadow: none;
+        padding: 0;
+        background: #ffffff;
+    }
+    .btn-download {
+        display: none;
+    }
+}
